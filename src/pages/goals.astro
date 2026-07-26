@@ -1,0 +1,19 @@
+---
+import "../styles/global.css";
+import Goals from "../components/Goals.jsx";
+import FloatingNav from "../components/FloatingNav.jsx";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Goals</title>
+  </head>
+  <body>
+    <!-- client:load ensures Supabase connection initializes and hooks run seamlessly on load -->
+    <Goals client:load />
+
+    <FloatingNav client:load />
+  </body>
+</html>

@@ -1,0 +1,19 @@
+---
+import "../styles/global.css";
+import Help from "../components/Help.jsx";
+import FloatingNav from "../components/FloatingNav.jsx";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Help</title>
+  </head>
+  <body>
+    <!-- client:load ensures Supabase connection initializes and hooks run seamlessly on load -->
+    <Help client:load />
+
+    <FloatingNav client:load />
+  </body>
+</html>

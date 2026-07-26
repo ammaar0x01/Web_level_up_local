@@ -1,0 +1,50 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Yesteryear&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-yesteryear: "Yesteryear", cursive;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+/* .no-scrollbar::-webkit-scrollbar {
+  display: none;
+} */
+
+/* Hide scrollbar for IE, Edge and Firefox */
+/* .no-scrollbar {
+  -ms-overflow-style: none; 
+  scrollbar-width: none;  
+} */
+
+/* src/styles/global.css */
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 10px; /* Width of the vertical scrollbar */
+  height: 10px; /* Height of horizontal scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: #ffedd5; /* Light orange track background (Tailwind orange-100) */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f97316; /* Vibrant orange thumb/controller (Tailwind orange-500) */
+  border-radius: 9999px;
+  border: 2px solid #ffedd5; /* Creates a nice padding effect inside the track */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ea580c; /* Darker orange on hover (Tailwind orange-600) */
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #f97316 #ffedd5;
+}

@@ -22,3 +22,9 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+.trash 
+.temp 
+_trash 
+
+_notes.txt

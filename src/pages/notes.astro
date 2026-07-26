@@ -1,0 +1,19 @@
+---
+import "../styles/global.css";
+import Notes from "../components/Notes.jsx";
+import FloatingNav from "../components/FloatingNav.jsx";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Notes</title>
+  </head>
+  <body>
+    <!-- client:load tells Astro to hydrate the React component on the browser -->
+    <Notes client:load />
+
+    <FloatingNav client:load />
+  </body>
+</html>
