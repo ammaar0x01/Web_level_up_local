@@ -1,4 +1,10 @@
-# Astro Starter Kit: Minimal
+# Level Up | Local and Light 
+```
+Started: 2026-07-26
+Updated: 2026-07-26
+Version: 0.2
+
+```
 
 ```sh
 npm create astro@latest -- --template minimal

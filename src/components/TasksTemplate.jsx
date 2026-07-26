@@ -1,5 +1,5 @@
-// src/components/tasks/TasksTemplate.jsx
 // @ts-nocheck
+
 import React, { useState } from "react";
 import {
   Edit3,
@@ -9,7 +9,6 @@ import {
   AlertTriangle,
 } from "lucide-react";
 import { motion, AnimatePresence, useMotionValue, useTransform } from "framer-motion";
-// import { playCheck, playSound, playUncheck } from "../../../hooks/playSound";
 
 const theme = {
   h3: "text-xl font-montserrat font-semibold text-white tracking-[-1px] whitespace-nowrap",
@@ -650,124 +649,3 @@ function TaskItem({ task, onToggle, onDelete, onEdit, theme }) {
     </div>
   );
 }
-
-
-// function Item({ task, onToggle, onDelete, onEdit, theme }) {
-//   const [isExpanded, setIsExpanded] = useState(false);
-
-//   const x = useMotionValue(0); 
-  
-//   const checkOpacity = useTransform(x, [0, 80], [0, 1]);
-//   const deleteOpacity = useTransform(x, [-80, 0], [1, 0]);
-
-//   const handleDragEnd = (event, info) => {
-//     if (info.offset.x > 100 && task.status !== "completed") {
-//       onToggle(); 
-//     } else if (info.offset.x < -100) {
-//       onDelete(); 
-//     }
-//   };
-
-//   return (
-//     <div className="relative overflow-hidden rounded-xl mb-2">
-//       <div className="absolute inset-0 flex items-center justify-between px-6 bg-zinc-900 rounded-xl">
-//         <motion.div 
-//           style={{ opacity: checkOpacity }} 
-//           className="flex items-center gap-2 text-emerald-400 font-bold font-montserrat text-sm"
-//         >
-//           <CheckCircle size={22} />
-//           <span>Complete</span>
-//         </motion.div>
-
-//         <motion.div 
-//           style={{ opacity: deleteOpacity }} 
-//           className="flex items-center gap-2 text-red-500 font-bold font-montserrat text-sm ml-auto"
-//         >
-//           <span>Delete</span>
-//           <Trash2 size={22} />
-//         </motion.div>
-//       </div>
-
-//       <motion.div
-//         drag="x"
-//         dragConstraints={{ left: 0, right: 0 }} 
-//         style={{ x }}
-//         onDragEnd={handleDragEnd}
-//         initial={{ opacity: 0, y: 10 }}
-//         animate={{ opacity: 1, y: 0 }}
-//         onClick={() => setIsExpanded(!isExpanded)}
-//         className={`
-//           relative z-10 bg-black
-//           p-4 m-0 
-//           flex items-start justify-between group items-center
-//           cursor-pointer 
-//           ${theme}`}
-//       >
-//         <div className="flex items-center gap-3 flex-1 overflow-hidden">
-//           <button
-//             onClick={(e) => {
-//               e.stopPropagation();
-//               onToggle();
-//             }}
-//             className={`cursor-pointer p-2 rounded-full transition-colors mt-0.5 ${
-//               task.status === "completed"
-//                 ? "text-emerald-500"
-//                 : "text-slate-300 hover:text-emerald-600"
-//             }`}
-//           >
-//             <CheckCircle size={22} />
-//           </button>
-
-//           <div className="flex-1 min-w-0">
-//             <h3
-//               className={`font-montserrat font-medium break-words leading-tight 
-//                 ${
-//                   task.status === "completed"
-//                     ? "line-through opacity-50"
-//                     : "text-slate-100"
-//                 }`}
-//             >
-//               {task.title}
-//             </h3>
-
-//             {/* <div
-//               className={`${isExpanded ? "opacity-100" : "opacity-0"} 
-//               group-hover:opacity-100 transition-opacity 
-//               font-montserrat font-medium text-orange-600    
-//               tracking-[0px] mt-1`}
-//             > */}
-//               {/* <p className="text-[10px] sm:text-[14px] text-slate-500">
-//                 {formatJoinDate(task.created_at)}
-//               </p>  */}
-//             {/* </div> */}
-//           </div>
-//         </div>
-
-//         <div
-//           className={`${isExpanded ? "opacity-100" : "opacity-0"} group-hover:opacity-100 transition-opacity flex items-center gap-1 ml-4 shrink-0`}
-//           onClick={(e) => e.stopPropagation()}
-//         >
-//           <button
-//             onClick={() => {
-//               playSound('click');
-//               onEdit();
-//             }}
-//             className="cursor-pointer p-2 text-slate-400 hover:text-amber-600 hover:bg-amber-50 rounded-lg transition-all"
-//           >
-//             <Edit3 size={18} />
-//           </button>
-//           <button
-//           onClick={() => {
-//               playAlert();
-//               onDelete();
-//             }}
-//             className="cursor-pointer p-2 text-slate-400 hover:text-red-600 hover:bg-red-50 rounded-lg transition-all"
-//           >
-//             <Trash2 size={18} />
-//           </button>
-//         </div>
-//       </motion.div>
-//     </div>
-//   );
-// }
-

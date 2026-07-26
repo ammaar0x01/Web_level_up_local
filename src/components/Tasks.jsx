@@ -1,8 +1,8 @@
-// src/components/tasks/Tasks.jsx
 // @ts-nocheck
+
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-// import { pageNames } from "../../pages";
+
 import TasksTemplate from "./TasksTemplate";
 
 function TabButton({ isActive, onClick, label }) {
@@ -23,8 +23,6 @@ function TabButton({ isActive, onClick, label }) {
 }
 
 export default function Tasks() {
-//   document.title = "Tasks";
-
   const [activeTab, setActiveTab] = useState("daily");
   const [tasks, setTasks] = useState([]);
   const [profile, setProfile] = useState({ xp: 0 });
@@ -115,21 +113,21 @@ export default function Tasks() {
           <h2 className="text-7xl font-montserrat py-4 pb-2">Tasks</h2>
 
           {/* --- XP Display Section */}
-          {/* <div className="flex justify-center items-center gap-3">
-            <div className="flex items-center gap-2 bg-white px-4 py-1.5 rounded-full shadow-sm border border-orange-100">
-              <span className="text-orange-500 font-bold text-sm">XP</span>
+          <div className="flex justify-center items-center gap-3">
+            <div className="flex items-center gap-2 bg-orange-300 px-4 py-1.5 rounded-full shadow-sm border border-orange-100">
+              {/* <span className="text-orange-500 font-bold text-sm">XP</span> */}
               <span className="text-slate-800 font-black">
-                {profile.xp || 0}
+                {tasks.length || 0} Tasks 
               </span>
             </div>
 
-            <div className="flex items-center gap-2 bg-orange-500 text-white px-4 py-1.5 rounded-full shadow-sm">
+            {/* <div className="flex items-center gap-2 bg-orange-500 text-white px-4 py-1.5 rounded-full shadow-sm">
               <span className="text-white/80 font-bold text-sm">Level</span>
               <span className="font-black">
                 {Math.floor((profile.xp || 0) / 1000)}
               </span>
-            </div>
-          </div> */}
+            </div> */}
+          </div>
 
         </div>
 

@@ -1,5 +1,5 @@
-// src/components/NotesApp.jsx
 // @ts-nocheck
+
 import React, { useState, useEffect, useRef } from "react";
 import {
   Edit3,
