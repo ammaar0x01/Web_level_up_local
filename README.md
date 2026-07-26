@@ -3,35 +3,26 @@
 Started: 2026-07-26
 Updated: 2026-07-26
 Version: 0.2
-
 ```
 
-```sh
-npm create astro@latest -- --template minimal
-```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Run the program 
+How to run the dist folder by itself
 
-## 🚀 Project Structure
+> NOTE: Ensure that you have Nodejs, or Python installed on your computer 
 
-Inside of your Astro project, you'll see the following folders and files:
+1. Download and extract the 'dist' folder (Or download the entire project)
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+2. Open your terminal **inside your copied folder (dist)** and run one of these commands:
+    - Using Node.js (Easiest): npx serve
+    - Using Python: python -m http.server
+    - Using VS Code: Right-click index.html and select Open with Live Server (if you have that extension installed).
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+3. Open your web-browser, and type the IP address that is in the command-line
+---
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
 
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
+## Commands
 
 All commands are run from the root of the project, from a terminal:
 
@@ -44,6 +35,6 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
-## 👀 Want to learn more?
+## Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).

@@ -200,7 +200,7 @@ export default function Home() {
           </p>
 
           {/* Quick Stats Pill */}
-          <div className="flex flex-wrap items-center gap-3 pt-2 border-t border-slate-800">
+          {/* <div className="flex flex-wrap items-center gap-3 pt-2 border-t border-slate-800">
             <div className="flex items-center gap-2 bg-orange-500 text-white px-3.5 py-1.5 rounded-full text-xs font-black shadow-sm">
               <Trophy size={14} />
               <span>Level {userLevel}</span>
@@ -215,7 +215,8 @@ export default function Home() {
               <CheckSquare size={14} className="text-orange-400" />
               <span>{completedTasksCount} / {totalTasksCount} Tasks Completed</span>
             </div>
-          </div>
+          </div> */}
+          
         </motion.div>
 
         {/* === Quick Navigation Grid === */}

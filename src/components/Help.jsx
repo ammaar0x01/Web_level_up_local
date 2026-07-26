@@ -302,7 +302,7 @@ Rules:
           </motion.div>
 
           {/* === Issue 2: General FAQ Placeholder === */}
-          <motion.div 
+          {/* <motion.div 
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.05 }}
@@ -350,7 +350,7 @@ Rules:
                 </motion.div>
               )}
             </AnimatePresence>
-          </motion.div>
+          </motion.div> */}
 
         </div>
 

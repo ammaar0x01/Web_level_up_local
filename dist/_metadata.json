@@ -1,0 +1,21 @@
+{
+  "name": "LevelUp | Local and Light",
+  "about": "A web-app, made using Astro, React, and Tailwindcss. An app for people to manage their task, goals and ideas.",
+  "started": "2026-07-26",
+  "updated": "2026-07-26",
+  "version": "0.2",
+  "status": "work-in-progress",
+  "git_branch_name": "MASTER",
+  "github_repo": "https://github.com/ammaar0x01/Web_level_up_local",
+  "website_URL": "https://leveluptasks.vercel.app/",
+  "app_download_URL": "[none]",
+  "human": "ammaar0x01",
+
+  "routes": {
+    "home": "/", 
+    "tasks": "/tasks",
+    "goals": "/goals",
+    "notes": "/notes",
+    "help": "/help"
+  }
+}
