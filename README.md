@@ -2,7 +2,7 @@
 ```
 Started: 2026-07-26
 Updated: 2026-07-26
-Version: 0.2
+Version: 0.3
 ```
 
 
@@ -14,8 +14,8 @@ How to run the dist folder by itself
 1. Download and extract the 'dist' folder (Or download the entire project)
 
 2. Open your terminal **inside your copied folder (dist)** and run one of these commands:
-    - Using Node.js (Easiest): npx serve
-    - Using Python: python -m http.server
+    - Using Node.js (Easiest): `npx serve`
+    - Using Python: `python -m http.server`  or `python3 -m http.server` (Linux or MacOS)
     - Using VS Code: Right-click index.html and select Open with Live Server (if you have that extension installed).
 
 3. Open your web-browser, and type the IP address that is in the command-line
